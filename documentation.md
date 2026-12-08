@@ -196,7 +196,7 @@
 | h5pSingleChoiceSet  | clicking at possible answer – statement is generated directly after interacted  |  answered | 1 | 1 | 1 | 0 |
 | h5pSingleChoiceSet  | answering last question – first interacted, than answered and last completed generated  |  completed | 1 | 0 | 1 | 1 |
 
-##H5P_Summary
+## H5P_Summary
 | Activity  | Event | Verb (action) | HasCompletion | HasResponse | HasScore | HasDuration |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | H5PSummary  | clicking on a possible answer  |  interacted | 0 | 0 | 0 | 0 |
